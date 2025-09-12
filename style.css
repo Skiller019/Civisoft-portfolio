@@ -1,0 +1,46 @@
+header{
+    display: inline;
+}
+h1{
+    border: solid;
+    border-radius: 20px;
+    text-align: center;
+    width: 1000px;
+    height: 75px;
+    color: blueviolet;
+    background-color: red;
+    font-size: 50px;
+    font-weight: bolder;
+}
+li{
+    display: inline;
+    margin: 50px;
+    border: solid;
+    border-radius: 300px;
+    font-size: 28px;
+    background-color: lawngreen;
+}
+p{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bolder;
+    margin-top: 35px;
+    text-transform: capitalize;
+}
+strong{
+    margin-left: 650px;
+    font: size 50px;
+    color: red;
+
+}
+pre{
+    color: rebeccapurple;
+    font-size: 35px;
+    text-align: center;
+    border: dotted;
+    border-radius: 20px;
+}
+body{
+    background-color: goldenrod;
+}
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+</head>
+<body>
+    <div style="text-align: left; display: inline-block; margin-left: 500px;">
+        <h1>HTML form project(facebook log-in)</h1>
+        <div style="color: blue; text-align: center;">
+            <h1>facebook</h1>
+        </div>
+        <div style="border: solid;">
+            <h1 style="text-align: center;">Create a new account</h1>
+            <p style="text-align: center;">it's quick and easy</p>
+            <hr>
+        
+        <form style="margin: 10px; display: inline;">
+            <input type="text" placeholder="First name" size="35px">
+            <input type="text" placeholder="Surname" size="35px">
+            <h4 style="text-align: left;">Date of birth</h4>
+            <form style="text-align: left">
+                <label for="Day">Day</label>
+                <select id="Day" name="Day"required>
+                    <option value="">Day</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                </select>
+                <select id="Month" name="Month" required>
+                    <option value="">Month</option>
+                    <option value="January">January</option>
+                    <option value="February">February</option>
+                    <option value="March">March</option>
+                    <option value="April">April</option>
+                    <option value="May">May</option>
+                </select>
+                <select id="Year" name="Year" required>
+                    <option value="">Year</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                </select>         
+            </form>
+            <form style="display: inline;">
+                <h4>Gender ?</h4>
+                <div style="border: solid; display: inline; width: 50px;">
+                    <input type="radio" name="Gender" value="male">Male
+                </div>
+                <div style="border: solid; display: inline; margin-left: 20px; margin-right: 20px;">
+                    <input type="radio" name="Gender" value="female">Female
+                </div> 
+                <div style="border: solid; display: inline;">
+                    <input type="radio" name="Gender" value="custom">Custom
+                </div>
+            </form>  
+            <form>
+                <div style="margin-top: 5px;">
+                    <input type="text" name="contact" placeholder="Mobile number or email address" size="65px">
+                </div>
+            </form>
+            <form>
+                <div style="margin-top: 5px;">
+                    <input type="password" name="password" placeholder="New password" required size="65px">
+                </div>
+            </form> 
+            <H4>
+            <p>People who uses our service may have uploaded <br>
+            your contacts information to Facebook.<a href="links.html">learn more</a></p> 
+            </H4> 
+            <h4>
+            <p>By clicking sign-up, you agree to our <a href="./links.html">Terms,<br>
+               Privacy Policy</a> and <a href="./index .html">Cookies Policy.</a><br>
+               You may receive SMS notifications from us and can opt out at any time.
+            </p>
+            </h4>
+            <div style=" text-align: center; size: 50px; color: green;" >
+                <button type="submit">Sign-up</button>
+            </div>
+            <p style="text-align: center;"><a href="./links.html">Already have an account?</a></p>
+        </form>
+        </div>
+     </div>
+    
+</body>
+</html>
